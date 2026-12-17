@@ -106,5 +106,8 @@ python -m pytest tests -q
 - Date and email checks cover common formats only
 
 ## Author
+Athul VS
+GitHub:http://github.com/Athul482
+LinkedIn:www.linkedin.com/in/athul-vs-837a02264
 
-Your name, with links to GitHub and LinkedIn.
+
